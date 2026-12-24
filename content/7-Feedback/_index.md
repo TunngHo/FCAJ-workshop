@@ -42,4 +42,4 @@ Yes, I would recommend FCAJ to my friends, especially those who are interested i
 
 - **Suggestions:** I hope FCAJ can organize more technical workshops, knowledge-sharing sessions, and team-building activities to create additional learning and networking opportunities.
 - **Future Participation:** I would be happy to continue participating in similar programs in the future, as they provide valuable opportunities to improve my technical knowledge, gain practical experience, and develop professionally.
-- **Additional Comments:** Overall, I sincerely appreciate the opportunity to participate in the First Cloud AI Journey program. The knowledge, guidance, and experiences gained during this journey have been valuable to my personal and professional development.
+- **Additional Comments:** Overall, I sincerely appreciate the opportunity to participate in the First Cloud AI Journey program. The knowledge, guidance, and experiences gained during this journey have been valuable to my personal and professional development..

@@ -48,4 +48,4 @@ Có, tôi sẵn sàng giới thiệu FCAJ cho bạn bè, đặc biệt là nhữ
 
 - **Mong muốn tham gia trong tương lai (Future Participation):** Tôi rất mong muốn có cơ hội tiếp tục tham gia những chương trình tương tự trong tương lai, bởi đây là những trải nghiệm có giá trị giúp tôi nâng cao kiến thức chuyên môn, tích lũy kinh nghiệm thực tế và phát triển bản thân một cách chuyên nghiệp hơn.
 
-- **Ý kiến bổ sung (Additional Comments):** Nhìn chung, tôi thực sự trân trọng cơ hội được tham gia chương trình First Cloud AI Journey. Những kiến thức, sự hướng dẫn và kinh nghiệm tích lũy được trong suốt hành trình này đã mang lại nhiều giá trị thiết thực cho quá trình phát triển bản thân cũng như định hướng nghề nghiệp của tôi trong tương lai.
+- **Ý kiến bổ sung (Additional Comments):** Nhìn chung, tôi thực sự trân trọng cơ hội được tham gia chương trình First Cloud AI Journey. Những kiến thức, sự hướng dẫn và kinh nghiệm tích lũy được trong suốt hành trình này đã mang lại nhiều giá trị thiết thực cho quá trình phát triển bản thân cũng như định hướng nghề nghiệp của tôi trong tương lai..
